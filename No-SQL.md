@@ -5,5 +5,4 @@
 Fast search 
 Can use low end hardware 
 horizontal partitioning
-***
 Number of rows are separated instead of columns (normalization)  
