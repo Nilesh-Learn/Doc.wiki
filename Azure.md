@@ -1,0 +1,1 @@
+What is serverless? -> Abstraction of servers 
