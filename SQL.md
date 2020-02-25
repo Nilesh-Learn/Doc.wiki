@@ -34,6 +34,7 @@ Agg functions -> Count, min max, avg, sum
 ![Kudvenkat img group by ](http://4.bp.blogspot.com/-W-UFEunXMxA/UCrBRT6UbFI/AAAAAAAAAOA/C4apjGrNWJQ/s1600/Grouping+by+city.png)
 
 When group by is applied on multiple columns, you'll get those extra rows. 
+Grouped by gender so you'll get every city twice. (Depending on data) 
 
 `Select City, Gender, SUM(Salary) as TotalSalary,`
 `COUNT(ID) as TotalEmployees`
@@ -41,6 +42,17 @@ When group by is applied on multiple columns, you'll get those extra rows.
 `group by City, Gender`
 
 ![Kudvenkat img group by multiple ](http://3.bp.blogspot.com/-HEgFPjQkBq8/UCrDHPfOnvI/AAAAAAAAAOQ/WkNWd7vRRJE/s1600/Group+By+using+Multiple+aggregate+functions.png)
+
+**Having clause** : used with group by. 
+
+`Select City, SUM(Salary) as TotalSalary`
+
+`from tblEmployee`
+
+`Where Gender = 'Male'`
+
+`group by City`
+`Having City = 'London'`
 
 5. 
 
