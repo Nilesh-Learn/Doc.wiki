@@ -52,7 +52,16 @@ Grouped by gender so you'll get every city twice. (Depending on data)
 `Where Gender = 'Male'`
 
 `group by City`
+
 `Having City = 'London'`
+
+**Diff having & where**
+
+* WHERE clause can be used with - Select, Insert, and Update statements, where as HAVING clause can only be used with the Select statement.
+
+* WHERE filters rows before aggregation (GROUPING), where as, HAVING filters groups, after the aggregations are performed.
+
+* Aggregate functions cannot be used in the WHERE clause, unless it is in a sub query contained in a HAVING clause, whereas, aggregate functions can be used in Having clause.
 
 5. 
 
