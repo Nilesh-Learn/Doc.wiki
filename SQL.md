@@ -33,4 +33,7 @@ Agg functions -> Count, min max, avg, sum
 
 ![Kudvenkat img group by ](http://4.bp.blogspot.com/-W-UFEunXMxA/UCrBRT6UbFI/AAAAAAAAAOA/C4apjGrNWJQ/s1600/Grouping+by+city.png)
 
+When group by is applied 
+
+5. 
 
