@@ -5,7 +5,7 @@ ADD CONSTRAINT { CONSTRAINT_NAME } CHECK ( BOOLEAN_EXPRESSION )`
 
 2. Identity 
 
-If a column is marked as an **identity **column, then the values for this column are automatically generated, when you insert a new row into the table
+If a column is marked as an **identity ** column, then the values for this column are automatically generated, when you insert a new row into the table
 
 `PersonId int Identity(1,1) Primary Key,`
 
@@ -15,5 +15,22 @@ but automatic increment will be turned off
 3. Unique 
 A table can have, only one primary key. If you want to enforce uniqueness on 2 or more columns, then we use unique key constraint.
 
-* A table can have only one primary key, but more than one unique key
+*  A table can have only one primary key, but more than one unique key
 *  Primary key does not allow nulls, where as unique key allows one null
+
+4. Group By 
+
+Group by clause is used to group a selected set of rows into a set of summary rows by the values of one or more columns or expressions. It is always used _in conjunction with one or more aggregate functions._
+
+Agg functions -> Count, min max, avg, sum 
+
+`Select City, SUM(Salary) as TotalSalary `
+`from tblEmployee`
+`Group by City`
+
+
+![KudVenkat Table1 ](http://4.bp.blogspot.com/-dACPINAX2ic/UCq_dzhPRUI/AAAAAAAAAN4/xm6bL9_o3Cc/s1600/Employee+Table.png)
+
+![Kudvenkat img group by ](http://4.bp.blogspot.com/-W-UFEunXMxA/UCrBRT6UbFI/AAAAAAAAAOA/C4apjGrNWJQ/s1600/Grouping+by+city.png)
+
+
