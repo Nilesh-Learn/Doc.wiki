@@ -63,5 +63,20 @@ Grouped by gender so you'll get every city twice. (Depending on data)
 
 * Aggregate functions cannot be used in the WHERE clause, unless it is in a sub query contained in a HAVING clause, whereas, aggregate functions can be used in Having clause.
 
-5. 
+5. Joins 
+
+![Joins](http://2.bp.blogspot.com/-BPFVFKMch0U/UDATcsxRwFI/AAAAAAAAAPY/kq22InfDeaE/s1600/Joins+in+picture.png)
+
+
+self join 
+
+`Select E.Name as Employee, M.Name as Manager`
+
+`from tblEmployee E`
+
+`Left Join tblEmployee M`
+
+`On E.ManagerId = M.EmployeeId`
+
+
 
