@@ -1,0 +1,1 @@
+Prefer composition (has a) over inheritance (Is a) 
