@@ -6,6 +6,6 @@ Child class can exists without parent class.
 child class's life cycle depends on parent class's life cycle.
 
 # Generalization  - 
-Person base is a base class. Example of generalization. You create other classes inheriting from person.  
+Person is a base class. Example of generalization. You create other classes inheriting from person.  
 
 
